@@ -1,5 +1,5 @@
 name: thermos
-version: 3.0.0
+version: 3.1.0
 description: "Thermos correctness, security, and maintainability reviews with portable reviewer agents"
 author: yersonargotev
 license: "MIT"

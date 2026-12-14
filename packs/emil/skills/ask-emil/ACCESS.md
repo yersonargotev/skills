@@ -36,6 +36,7 @@ approvals and output destinations in the user's target project.
 - `/choreograph`: [emil:choreograph]({{packy.access:emil:choreograph}})
 - `/emil-design-eng`: [emil:emil-design-eng]({{packy.access:emil:emil-design-eng}})
 - `/find-animation-opportunities`: [emil:find-animation-opportunities]({{packy.access:emil:find-animation-opportunities}})
+- `/fix-layout-shift`: [emil:fix-layout-shift]({{packy.access:emil:fix-layout-shift}})
 - `/gestures`: [emil:gestures]({{packy.access:emil:gestures}})
 - `/improve-animations`: [emil:improve-animations]({{packy.access:emil:improve-animations}})
 - `/learn-taste`: [emil:learn-taste]({{packy.access:emil:learn-taste}})

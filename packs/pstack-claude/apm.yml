@@ -1,5 +1,5 @@
 name: pstack-claude
-version: 6.3.0
+version: 6.3.1
 description: "Apply pstack's reviewed portable engineering workflows and principles (Claude Code variants)"
 author: yersonargotev
 license: "MIT"

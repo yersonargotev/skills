@@ -1,5 +1,5 @@
 name: pstack
-version: 6.3.0
+version: 6.3.1
 description: "Apply pstack's reviewed portable engineering workflows and principles (Agents variants; use the -claude package for Claude Code)"
 author: yersonargotev
 license: "MIT"

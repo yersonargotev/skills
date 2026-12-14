@@ -1,5 +1,5 @@
 name: matty
-version: 5.0.2
+version: 5.1.0
 description: "Matty workflow"
 author: yersonargotev
 license: "MIT"
@@ -8,4 +8,4 @@ x-packy:
   surface: agents
   origins:
     - repository: mattpocock/skills
-      commit: d65391149dbb5fe76478e76fa8d5122b2aa5a70e
+      commit: dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf

@@ -1,16 +1,18 @@
 # Vendored implementation workflow
 
 This reference vendors the instruction body of Matt Pocock's
-[`implement` skill](https://github.com/mattpocock/skills/blob/84fdeffd12f2ee307994d1eb6feb48173b6e0502/skills/engineering/implement/SKILL.md),
+[`implement` skill](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/implement/SKILL.md),
 licensed under the MIT License. The source repository's copyright notice and
 license are preserved in [`LICENSE-matt-pocock`](LICENSE-matt-pocock).
 
 Implement the work described by the user in the spec or tickets.
 
-Use /tdd where possible, at pre-agreed seams.
+If the user passes a ticket reference, fetch it (and its spec, if any) from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
+
+Call the Skill tool with "tdd" where possible, at pre-agreed seams.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
 
-Once done, use /code-review to review the work.
+Once done, commit your work to the current branch.
 
-Commit your work to the current branch.
+Then call the Skill tool with "code-review" to review all commits made in this session. Commit any fixes on top.

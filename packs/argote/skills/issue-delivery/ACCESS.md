@@ -22,7 +22,8 @@ not execute the procedure or satisfy its runtime or human prerequisites.
 
 Read and follow the [source procedure](SKILL.md) and its gate references,
 resolved relative to this entry. Where the procedure or a reference names
-`/tdd` or `/code-review`, read and follow the matching prepared entry:
+`/tdd` or `/code-review`, or calls the Skill tool with `tdd` or
+`code-review`, read and follow the matching prepared entry:
 
 - `/tdd`: [matty:tdd]({{packy.access:matty:tdd}})
 - `/code-review`: [matty:code-review]({{packy.access:matty:code-review}})

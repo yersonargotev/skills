@@ -21,6 +21,7 @@ plugin's hooks, band or statusline, MCP server, or persistent mode tracker.
 | `ponytail-audit` | Apply the same quality review to the whole repository. |
 | `ponytail-debt` | Collect deliberate shortcuts marked with `shortcut:` or legacy `ponytail:` comments. |
 | `ponytail-gain` | Explain Ponytail 5's upstream benchmark results and limitations. |
+| `ponytail-task-to-pr` | Turn a task into a reviewed GitHub PR: code, PR, then review rounds until nothing is left. Pushes and posts on GitHub; runs only when the user invokes it. |
 | `ponytail-help` | Explain this Packy edition. |
 
 Use the client’s skill invocation mechanism to invoke `ponytail` or
@@ -46,7 +47,7 @@ packy install ponytail --surface agents --dry-run
 packy install ponytail --surface agents
 ```
 
-The complete Pack includes all six skills **and persistent guidance**. Packy
+The complete Pack includes all seven skills **and persistent guidance**. Packy
 blocks installation if another Pack, such as Argote, already owns the host's
 instruction file. In that case select only skills. For just the conversational
 coding skill, select it explicitly:

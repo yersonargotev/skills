@@ -10,11 +10,11 @@ marketplace:
     - name: addy
       description: "Addy agent skills"
       source: ./packs/addy
-      version: 5.3.0
+      version: 5.4.1
     - name: argote
-      description: "Yerson Argote's engineering, communication, and issue-delivery workflows"
+      description: "Yerson Argote's engineering, communication, and issue-delivery workflows, plus a front door to Matt Pocock's skills flow"
       source: ./packs/argote
-      version: 5.5.0
+      version: 5.6.1
     - name: claude
       description: "Portable HTML explanation and planning skills from the Claude community repository"
       source: ./packs/claude
@@ -26,15 +26,15 @@ marketplace:
     - name: emil
       description: "Emil Kowalski skills for UI design, web and Expo animation, mobile polish, Swift, and frontend libraries"
       source: ./packs/emil
-      version: 4.3.0
+      version: 4.4.0
     - name: humanlayer
       description: "HumanLayer skills for visual explanations, pull requests, React types, and agentic workflows"
       source: ./packs/humanlayer
-      version: 4.2.0
+      version: 4.3.0
     - name: matty
       description: "Matty workflow"
       source: ./packs/matty
-      version: 5.1.0
+      version: 6.0.1
     - name: orchestrate
       description: "Coordinate focused Codex subagents"
       source: ./packs/orchestrate
@@ -48,17 +48,17 @@ marketplace:
       source: ./packs/packy-claude
       version: 1.2.0
     - name: ponytail
-      description: "Ponytail 5 minimal-code guidance and six skills, adapted for Packy without plugin runtime hooks"
+      description: "Ponytail 5 minimal-code guidance and seven skills, adapted for Packy without plugin runtime hooks"
       source: ./packs/ponytail
-      version: 3.2.0
+      version: 3.3.0
     - name: pstack
       description: "Apply pstack's reviewed portable engineering workflows and principles (Agents variants; use the -claude package for Claude Code)"
       source: ./packs/pstack
-      version: 6.3.1
+      version: 6.4.0
     - name: pstack-claude
       description: "Apply pstack's reviewed portable engineering workflows and principles (Claude Code variants)"
       source: ./packs/pstack-claude
-      version: 6.3.1
+      version: 6.4.0
     - name: thermos
       description: "Thermos correctness, security, and maintainability reviews with portable reviewer agents"
       source: ./packs/thermos
@@ -66,8 +66,8 @@ marketplace:
     - name: warp
       description: "Warp common engineering and agent workflows"
       source: ./packs/warp
-      version: 2.6.0
+      version: 2.6.1
     - name: web
       description: "Web automation and React engineering skills"
       source: ./packs/web
-      version: 4.1.0
+      version: 4.2.0

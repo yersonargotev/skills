@@ -1,5 +1,5 @@
 name: addy
-version: 5.3.0
+version: 5.4.1
 description: "Addy agent skills"
 author: yersonargotev
 license: "MIT"
@@ -8,4 +8,4 @@ x-packy:
   surface: agents
   origins:
     - repository: addyosmani/agent-skills
-      commit: e997ac5b9a74eab332d5e9793bb38a38c8cfdd74
+      commit: 702dac3bb2282d8c88c003acb15070e21331cd08

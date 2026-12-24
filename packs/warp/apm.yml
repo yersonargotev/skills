@@ -1,5 +1,5 @@
 name: warp
-version: 2.6.0
+version: 2.6.1
 description: "Warp common engineering and agent workflows"
 author: yersonargotev
 license: "MIT"
@@ -8,4 +8,4 @@ x-packy:
   surface: agents
   origins:
     - repository: warpdotdev/common-skills
-      commit: 8792394ff1b655e0af451b8fabb68ef0cfcbd208
+      commit: 9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d

@@ -1,6 +1,6 @@
 name: ponytail
-version: 3.2.0
-description: "Ponytail 5 minimal-code guidance and six skills, adapted for Packy without plugin runtime hooks"
+version: 3.3.0
+description: "Ponytail 5 minimal-code guidance and seven skills, adapted for Packy without plugin runtime hooks"
 author: yersonargotev
 license: "MIT"
 x-packy:
@@ -8,4 +8,4 @@ x-packy:
   surface: agents
   origins:
     - repository: DietrichGebert/ponytail
-      commit: 09c434ab73ca43761c5d8b0c5d341926c2fba710
+      commit: c01848810e995f356b91dfcf5d1d24fa8c5dda67

@@ -117,7 +117,7 @@ Recommend `pstack:poteto-mode` for a broad workflow. Name a leaf skill when the 
 | Bring a verification skill and its feature map back in line with the app | `pstack:maintain-verification-skill` |
 | Formally verify a race, invariant, or other property that tests rarely reach | `pstack:create-formal-verification-skill` |
 | Bring formal verification back in line with changed code and distinguish drift from a bug | `pstack:maintain-formal-verification-skill` |
-| Draw a TLA+ statechart with the shortest path to each state that breaks a rule | `pstack:statechart` |
+| Show a TLA+ model or a Lean 4 proof as Mermaid charts, with the shortest path to each rule break or unproven gap | `pstack:statechart` |
 | Vet a performance number before reporting or acting on it | `pstack:benchmark-checklist` |
 | Run a large or cross-cutting change, or one to review after stepping away | `pstack:figure-it-out` |
 | Keep a decision log during a run, and review it afterward | `pstack:show-me-your-work` |
@@ -125,6 +125,7 @@ Recommend `pstack:poteto-mode` for a broad workflow. Name a leaf skill when the 
 | Turn their own working habits into a personal mode skill | `pstack:automate-me` |
 | Turn what a finished task taught into skill edits | `pstack:reflect` |
 | Stop agents from repeating the same mistakes in this repo | `pstack:correct` |
+| Audit agent-facing prose, replace enforceable rules with code and checks, and prune the rest by blinded ablation | `pstack:no-prose` |
 | Build a page whose buttons wake a Grok Bot over an available webhook integration | `pstack:make-bot-ui` |
 | Find their way around pstack | `pstack:poteto-help` |
 
@@ -138,6 +139,7 @@ Close calls:
 - `pstack:interrogate` reviews a diff; `pstack:blast-radius` checks consequences outside it.
 - `pstack:recall` uses accessible, authorized history and reports gaps. `pstack:ketchup` covers this chat since the user's last message. Picking up one branch uses the Session pickup playbook.
 - `pstack:figure-it-out` designs one rigorous run; Autonomous run drives a task toward a completion check.
+- `pstack:correct` starts from recurring agent mistakes and encodes fixes. `pstack:no-prose` audits existing docs, rules, and skills top-down and deletes prose that fails blinded ablation.
 
 External integrations such as bot webhooks, browser control, and schedulers require available tools and the user's task authority. pstack has no standalone `$orchestrate` skill. A separately installed skill with that name has its own contract.
 

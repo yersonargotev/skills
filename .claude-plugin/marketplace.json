@@ -8,13 +8,13 @@
     {
       "name": "addy",
       "description": "Addy agent skills",
-      "version": "5.3.0",
+      "version": "5.4.1",
       "source": "./packs/addy"
     },
     {
       "name": "argote",
-      "description": "Yerson Argote's engineering, communication, and issue-delivery workflows",
-      "version": "5.5.0",
+      "description": "Yerson Argote's engineering, communication, and issue-delivery workflows, plus a front door to Matt Pocock's skills flow",
+      "version": "5.6.1",
       "source": "./packs/argote"
     },
     {
@@ -32,19 +32,19 @@
     {
       "name": "emil",
       "description": "Emil Kowalski skills for UI design, web and Expo animation, mobile polish, Swift, and frontend libraries",
-      "version": "4.3.0",
+      "version": "4.4.0",
       "source": "./packs/emil"
     },
     {
       "name": "humanlayer",
       "description": "HumanLayer skills for visual explanations, pull requests, React types, and agentic workflows",
-      "version": "4.2.0",
+      "version": "4.3.0",
       "source": "./packs/humanlayer"
     },
     {
       "name": "matty",
       "description": "Matty workflow",
-      "version": "5.1.0",
+      "version": "6.0.1",
       "source": "./packs/matty"
     },
     {
@@ -67,20 +67,20 @@
     },
     {
       "name": "ponytail",
-      "description": "Ponytail 5 minimal-code guidance and six skills, adapted for Packy without plugin runtime hooks",
-      "version": "3.2.0",
+      "description": "Ponytail 5 minimal-code guidance and seven skills, adapted for Packy without plugin runtime hooks",
+      "version": "3.3.0",
       "source": "./packs/ponytail"
     },
     {
       "name": "pstack",
       "description": "Apply pstack's reviewed portable engineering workflows and principles (Agents variants; use the -claude package for Claude Code)",
-      "version": "6.3.1",
+      "version": "6.4.0",
       "source": "./packs/pstack"
     },
     {
       "name": "pstack-claude",
       "description": "Apply pstack's reviewed portable engineering workflows and principles (Claude Code variants)",
-      "version": "6.3.1",
+      "version": "6.4.0",
       "source": "./packs/pstack-claude"
     },
     {
@@ -92,13 +92,13 @@
     {
       "name": "warp",
       "description": "Warp common engineering and agent workflows",
-      "version": "2.6.0",
+      "version": "2.6.1",
       "source": "./packs/warp"
     },
     {
       "name": "web",
       "description": "Web automation and React engineering skills",
-      "version": "4.1.0",
+      "version": "4.2.0",
       "source": "./packs/web"
     }
   ]

@@ -1,5 +1,5 @@
 name: humanlayer
-version: 4.2.0
+version: 4.3.0
 description: "HumanLayer skills for visual explanations, pull requests, React types, and agentic workflows"
 author: yersonargotev
 license: "MIT"
@@ -8,4 +8,4 @@ x-packy:
   surface: agents
   origins:
     - repository: humanlayer/skills
-      commit: ca7c8088db69e315a8b2deea43820270457f8f3c
+      commit: 4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329

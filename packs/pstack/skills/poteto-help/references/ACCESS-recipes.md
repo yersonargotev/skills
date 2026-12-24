@@ -10,6 +10,7 @@ Swap in the real paths, installed skills, and done checks. Informal wording work
 - `pstack:poteto-mode read <thread>. restate the underlying issue in your own words, in plain english.`
 - `pstack:in-your-own-words <long or messy ask>`
 - `pstack:sharpen <your task>`
+- `pstack:reframe <what you're building, in your own words>`
 - `pstack:poteto-mode investigate why <symptom>. give me what we know, what data you used, and your best hypotheses. don't change any code yet.`
 - `use pstack:how to understand <subsystem>. then use pstack:why to find out why it broke recently.`
 - `pstack:recall my work on <topic> from last week, then read <issue>.`
@@ -37,6 +38,7 @@ Swap in the real paths, installed skills, and done checks. Informal wording work
 ## Review and ship
 
 - `pstack:interrogate the whole branch, but skeptically. don't change anything yet. no nitpicks unless it's a real bug or regression.` Read the dismissals too.
+- `pstack:no-prose <dir or repo>` audits agent-facing markdown, encodes enforceable rules in code and lints, and prunes the rest by blinded ablation.
 - `pstack:swarm check every package under <dir> against its check script. one worker per package. one report.`
 - `pstack:poteto-mode open the pr. small ordered commits, evidence in the description.`
 - `pstack:poteto-mode babysit this pr. get it green.` For status only: `pstack:poteto-mode check on pr <number>. anything outstanding?`

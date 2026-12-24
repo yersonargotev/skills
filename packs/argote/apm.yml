@@ -1,6 +1,6 @@
 name: argote
-version: 5.5.0
-description: "Yerson Argote's engineering, communication, and issue-delivery workflows"
+version: 5.6.1
+description: "Yerson Argote's engineering, communication, and issue-delivery workflows, plus a front door to Matt Pocock's skills flow"
 author: yersonargotev
 license: "MIT"
 x-packy:
@@ -8,5 +8,5 @@ x-packy:
   surface: agents
   origins:
     - repository: mattpocock/skills
-      commit: 84fdeffd12f2ee307994d1eb6feb48173b6e0502
+      commit: 6634aff3416b6cd9cc6ac825ab68349096ff35eb
   external_requirements: ["gh", "git"]

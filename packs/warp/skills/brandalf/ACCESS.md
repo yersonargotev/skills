@@ -49,10 +49,19 @@ under its preserved source contract and the active host/user authorization.
 The hosted brand source is a runtime input, not part of offline retrieval. Fetch
 it only when performing branding. Standalone Brandalf asks whether to retry or
 proceed when unavailable; the walkthrough caller has its own explicit fallback.
+Warp documentation guidance comes from the target `warpdotdev/docs` checkout,
+not from retrieval; when it is missing, pause the dependent docs work. The
+branding retry/proceed fallback does not cover missing docs guidance.
 
 # Brandalf
 
 Use this skill as the entrypoint for Warp and Oz branding work.
+
+## Warp documentation
+
+For Warp documentation, first locate the target `warpdotdev/docs` checkout and read its `AGENTS.md`, `.agents/rules/warp-positioning.md`, `.agents/references/terminology.md`, and `.agents/references/compliance-claims-policy.md`. Those versioned sources govern docs voice, framing, names, and compliance claims. Use the hosted brand skill for applicable visual guidance, not as a replacement for docs editorial rules or evidence of product behavior.
+
+If required docs guidance is missing, pause dependent docs work and report the gap. The best-effort branding fallback below does not replace required docs guidance. For drafting or substantive revision, also follow the checkout's `.agents/skills/draft_docs/SKILL.md`.
 
 ## Source of truth
 
@@ -60,7 +69,7 @@ The canonical brand skill lives at:
 
 `https://warp-brand-site.vercel.app/brand/skill`
 
-Before creating or revising any Warp- or Oz-branded asset, read that URL and use its contents as the source of truth for:
+Before creating or revising any Warp- or Oz-branded asset, read that URL and use its contents for the following, subject to the documentation precedence above:
 
 - visual style
 - color usage

@@ -1,9 +1,11 @@
 # Implement and verify
 
 Read the vendored workflow at [`implement.md`](implement.md) and apply it
-against the ready issue with the commit/review ordering adapted below. The
-vendored source remains unchanged; this delivery-specific ordering takes
-precedence over its closing review-before-commit sequence.
+against the ready issue with the commit/review sequence adapted below. The
+vendored source remains unchanged. Where it calls the Skill tool with `tdd`
+or `code-review`, load `/tdd` or `/code-review`. The issue fetched during
+qualification is its ticket reference, and this delivery-specific sequence
+takes precedence over its closing commit, review and fix steps.
 
 Use structured editing capabilities when available. In a command-only
 environment, keep edits small and independently parseable. Discover tools by

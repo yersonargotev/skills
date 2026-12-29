@@ -1,5 +1,5 @@
 name: emil
-version: 4.4.0
+version: 5.0.0
 description: "Emil Kowalski skills for UI design, web and Expo animation, mobile polish, Swift, and frontend libraries"
 author: yersonargotev
 license: "MIT"
@@ -8,4 +8,4 @@ x-packy:
   surface: agents
   origins:
     - repository: emilkowalski/skills
-      commit: 82d613b20ae1ef6e8c1951232d8f8edabf784f95
+      commit: 3ee2f065beba5b627beba0217d79d17b9c2a8423

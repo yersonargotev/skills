@@ -14,7 +14,7 @@
     {
       "name": "argote",
       "description": "Yerson Argote's engineering, communication, and issue-delivery workflows, plus a front door to Matt Pocock's skills flow",
-      "version": "5.6.1",
+      "version": "5.7.0",
       "source": "./packs/argote"
     },
     {
@@ -32,7 +32,7 @@
     {
       "name": "emil",
       "description": "Emil Kowalski skills for UI design, web and Expo animation, mobile polish, Swift, and frontend libraries",
-      "version": "4.4.0",
+      "version": "5.0.0",
       "source": "./packs/emil"
     },
     {

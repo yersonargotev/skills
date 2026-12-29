@@ -21,7 +21,7 @@ apm install yersonargotev/skills/packs/matty
 apm install yersonargotev/skills/packs/matty --skill tdd --skill code-review
 
 # A single skill
-apm install yersonargotev/skills/packs/emil/skills/animate
+apm install yersonargotev/skills/packs/emil/skills/emil-design-eng
 
 # Through the marketplace
 apm marketplace add yersonargotev/skills
@@ -41,10 +41,10 @@ Claude Code projects, or scope each one with `targets:` in your `apm.yml`.
 | Package | Version | Skills | Description |
 | --- | --- | --- | --- |
 | [`addy`](packs/addy) | 5.4.1 | 36 | Addy agent skills |
-| [`argote`](packs/argote) | 5.6.1 | 6 | Yerson Argote's engineering, communication, and issue-delivery workflows, plus a front door to Matt Pocock's skills flow |
+| [`argote`](packs/argote) | 5.7.0 | 8 | Yerson Argote's engineering, communication, and issue-delivery workflows, plus a front door to Matt Pocock's skills flow |
 | [`claude`](packs/claude) | 2.1.0 | 2 | Portable HTML explanation and planning skills from the Claude community repository |
 | [`cursor-team-kit`](packs/cursor-team-kit) | 1.1.0 | 3 | Cursor Team Kit skills for removing code slop and driving local CLI and UI harnesses |
-| [`emil`](packs/emil) | 4.4.0 | 23 | Emil Kowalski skills for UI design, web and Expo animation, mobile polish, Swift, and frontend libraries |
+| [`emil`](packs/emil) | 5.0.0 | 17 | Emil Kowalski skills for UI design, web and Expo animation, mobile polish, Swift, and frontend libraries |
 | [`humanlayer`](packs/humanlayer) | 4.3.0 | 7 | HumanLayer skills for visual explanations, pull requests, React types, and agentic workflows |
 | [`matty`](packs/matty) | 6.0.1 | 36 | Matty workflow |
 | [`orchestrate`](packs/orchestrate) | 4.1.0 | 1 | Coordinate focused Codex subagents |

@@ -14,7 +14,7 @@ marketplace:
     - name: argote
       description: "Yerson Argote's engineering, communication, and issue-delivery workflows, plus a front door to Matt Pocock's skills flow"
       source: ./packs/argote
-      version: 5.6.1
+      version: 5.7.0
     - name: claude
       description: "Portable HTML explanation and planning skills from the Claude community repository"
       source: ./packs/claude
@@ -26,7 +26,7 @@ marketplace:
     - name: emil
       description: "Emil Kowalski skills for UI design, web and Expo animation, mobile polish, Swift, and frontend libraries"
       source: ./packs/emil
-      version: 4.4.0
+      version: 5.0.0
     - name: humanlayer
       description: "HumanLayer skills for visual explanations, pull requests, React types, and agentic workflows"
       source: ./packs/humanlayer
